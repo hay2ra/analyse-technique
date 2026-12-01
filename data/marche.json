@@ -6,22 +6,22 @@
   "pct_au_dessus_ema200": 63.4,
   "pct_proches_plus_haut_52s": 5.8,
   "pct_recul_plus_20": 32.8,
-  "pct_hausse_du_jour": 50.4
+  "pct_hausse_du_jour": 50.6
  },
  "indices_et_secteurs": [
   {
    "ticker": "SPY",
    "nom": "S&P 500",
-   "cloture": 738.95,
-   "var_jour_pct": 0.82,
+   "cloture": 739.05,
+   "var_jour_pct": 0.84,
    "perf_1s": 2.3,
    "perf_1m": -2.2,
-   "perf_3m": -2.8,
-   "recul_pct": -5.5,
+   "perf_3m": -2.7,
+   "recul_pct": -5.4,
    "au_dessus_ema20": true,
    "au_dessus_ema50": false,
    "au_dessus_ema200": true,
-   "ema20": 735.79,
+   "ema20": 735.8,
    "ema50": 747.85,
    "ema200": 731.58,
    "rsi": 49.6
@@ -42,44 +42,44 @@
    "ema50": 686.84,
    "ema200": 680.02,
    "rsi": 49.6,
-   "rs_1m_vs_spy": -0.7,
+   "rs_1m_vs_spy": -0.8,
    "rs_3m_vs_spy": -2.5
   },
   {
    "ticker": "IWM",
    "nom": "Russell 2000",
-   "cloture": 275.42,
-   "var_jour_pct": 0.67,
-   "perf_1s": 3.6,
+   "cloture": 275.52,
+   "var_jour_pct": 0.7,
+   "perf_1s": 3.7,
    "perf_1m": -1.4,
-   "perf_3m": -5.0,
+   "perf_3m": -4.9,
    "recul_pct": -9.5,
    "au_dessus_ema20": true,
    "au_dessus_ema50": false,
-   "au_dessus_ema200": false,
-   "ema20": 272.69,
+   "au_dessus_ema200": true,
+   "ema20": 272.7,
    "ema50": 277.0,
    "ema200": 275.51,
-   "rsi": 51.9,
+   "rsi": 52.0,
    "rs_1m_vs_spy": 0.8,
    "rs_3m_vs_spy": -2.2
   },
   {
    "ticker": "^VIX",
    "nom": "VIX",
-   "cloture": 19.2,
-   "var_jour_pct": -12.57,
-   "perf_1s": -27.2,
-   "perf_1m": -9.2,
-   "perf_3m": 34.1,
-   "recul_pct": -52.0,
+   "cloture": 19.26,
+   "var_jour_pct": -12.3,
+   "perf_1s": -26.9,
+   "perf_1m": -8.9,
+   "perf_3m": 34.5,
+   "recul_pct": -51.9,
    "au_dessus_ema20": false,
    "au_dessus_ema50": false,
    "au_dessus_ema200": true,
-   "ema20": 23.46,
+   "ema20": 23.47,
    "ema50": 20.9,
-   "ema200": 18.57,
-   "rsi": 44.8
+   "ema200": 18.58,
+   "rsi": 44.9
   },
   {
    "ticker": "XLK",
@@ -192,7 +192,7 @@
    "ema50": 179.01,
    "ema200": 164.7,
    "rsi": 47.5,
-   "rs_1m_vs_spy": 0.0,
+   "rs_1m_vs_spy": -0.0,
    "rs_3m_vs_spy": 8.5
   },
   {
@@ -231,7 +231,7 @@
    "ema200": 168.99,
    "rsi": 56.8,
    "rs_1m_vs_spy": 3.8,
-   "rs_3m_vs_spy": 1.5
+   "rs_3m_vs_spy": 1.4
   },
   {
    "ticker": "XLE",
@@ -310,5 +310,5 @@
    "rs_3m_vs_spy": 2.5
   }
  ],
- "genere_le": "2026-12-01T22:25:34+01:00"
+ "genere_le": "2026-12-02T00:05:22+01:00"
 }
