@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-03T19:31:04+01:00",
+ "genere_le": "2026-12-03T19:48:38+01:00",
  "nb_ok": 93,
  "nb_echecs": 0,
  "echecs": [],
@@ -103,11 +103,9 @@
   "ETZ.PA",
   "AIR.PA",
   "BAYN.DE",
-  "UAL",
   "KR",
   "^STOXX",
   "^GDAXI",
-  "^GSPC",
   "^TNX"
  ],
  "parametres": {
