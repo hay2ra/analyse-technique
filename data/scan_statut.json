@@ -7,22 +7,23 @@
  "plafond_risque_usd": 60,
  "r3_autorise": true,
  "pistes": {
-  "R1": 27,
-  "R2": 3,
-  "R3": 120
+  "R1": 33,
+  "R2": 2,
+  "R3": 117
  },
- "genere_le": "2026-12-03T05:16:21+01:00",
- "derniere_seance": "2026-12-02",
+ "genere_le": "2026-12-04T06:34:39+01:00",
+ "derniere_seance": "2026-12-03",
  "nb_univers": 518,
- "nb_ok": 513,
- "nb_candidats": 169,
- "nb_candidats_resultats_connus": 168,
- "nb_candidats_resultats_proches": 6,
+ "nb_ok": 512,
+ "nb_candidats": 172,
+ "nb_candidats_resultats_connus": 169,
+ "nb_candidats_resultats_proches": 1,
  "echecs": [
   "AES",
   "FDXF",
   "HONA",
   "SPCX",
+  "TECH",
   "VYLR"
  ],
  "filtres": {
