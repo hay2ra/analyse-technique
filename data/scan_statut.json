@@ -9,15 +9,15 @@
  "pistes": {
   "R1": 34,
   "R2": 3,
-  "R3": 110
+  "R3": 108
  },
- "genere_le": "2026-12-08T08:12:37+01:00",
- "derniere_seance": "2026-12-07",
+ "genere_le": "2026-12-08T22:24:49+01:00",
+ "derniere_seance": "2026-12-08",
  "nb_univers": 518,
  "nb_ok": 514,
- "nb_candidats": 167,
- "nb_candidats_resultats_connus": 167,
- "nb_candidats_resultats_proches": 1,
+ "nb_candidats": 168,
+ "nb_candidats_resultats_connus": 168,
+ "nb_candidats_resultats_proches": 0,
  "echecs": [
   "FDXF",
   "HONA",
