@@ -7,17 +7,17 @@
  "plafond_risque_usd": 60,
  "r3_autorise": true,
  "pistes": {
-  "R1": 34,
+  "R1": 33,
   "R2": 3,
-  "R3": 108
+  "R3": 110
  },
- "genere_le": "2026-12-08T22:24:49+01:00",
+ "genere_le": "2026-12-09T02:31:37+01:00",
  "derniere_seance": "2026-12-08",
  "nb_univers": 518,
  "nb_ok": 514,
  "nb_candidats": 168,
  "nb_candidats_resultats_connus": 168,
- "nb_candidats_resultats_proches": 0,
+ "nb_candidats_resultats_proches": 2,
  "echecs": [
   "FDXF",
   "HONA",
