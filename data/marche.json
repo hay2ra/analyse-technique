@@ -1,12 +1,12 @@
 {
  "largeur_sp500": {
   "nb_titres": 500,
-  "pct_au_dessus_ema20": 50.4,
-  "pct_au_dessus_ema50": 56.6,
-  "pct_au_dessus_ema200": 60.8,
+  "pct_au_dessus_ema20": 50.0,
+  "pct_au_dessus_ema50": 56.0,
+  "pct_au_dessus_ema200": 61.0,
   "pct_proches_plus_haut_52s": 7.2,
-  "pct_recul_plus_20": 35.2,
-  "pct_hausse_du_jour": 41.8
+  "pct_recul_plus_20": 35.6,
+  "pct_hausse_du_jour": 44.2
  },
  "indices_et_secteurs": [
   {
@@ -122,21 +122,21 @@
   {
    "ticker": "XLC",
    "nom": "Communication",
-   "cloture": 109.91,
-   "var_jour_pct": 1.74,
-   "perf_1s": 0.6,
-   "perf_1m": 5.3,
-   "perf_3m": -1.1,
-   "recul_pct": -7.9,
+   "cloture": 111.77,
+   "var_jour_pct": 1.69,
+   "perf_1s": 0.8,
+   "perf_1m": 6.7,
+   "perf_3m": 1.2,
+   "recul_pct": -6.3,
    "au_dessus_ema20": true,
    "au_dessus_ema50": true,
-   "au_dessus_ema200": false,
-   "ema20": 107.27,
-   "ema50": 107.63,
-   "ema200": 109.91,
-   "rsi": 57.3,
-   "rs_1m_vs_spy": 7.0,
-   "rs_3m_vs_spy": 4.5
+   "au_dessus_ema200": true,
+   "ema20": 107.69,
+   "ema50": 107.79,
+   "ema200": 109.93,
+   "rsi": 61.1,
+   "rs_1m_vs_spy": 8.1,
+   "rs_3m_vs_spy": 5.9
   },
   {
    "ticker": "XLY",
@@ -293,22 +293,22 @@
   {
    "ticker": "XLRE",
    "nom": "Immobilier",
-   "cloture": 44.19,
-   "var_jour_pct": -0.38,
-   "perf_1s": 1.1,
-   "perf_1m": -0.2,
-   "perf_3m": 1.5,
-   "recul_pct": -4.1,
+   "cloture": 44.07,
+   "var_jour_pct": -0.27,
+   "perf_1s": 1.2,
+   "perf_1m": 0.2,
+   "perf_3m": 2.4,
+   "recul_pct": -4.3,
    "au_dessus_ema20": true,
    "au_dessus_ema50": true,
    "au_dessus_ema200": true,
-   "ema20": 43.72,
-   "ema50": 43.37,
-   "ema200": 42.84,
-   "rsi": 56.7,
-   "rs_1m_vs_spy": 1.4,
+   "ema20": 43.75,
+   "ema50": 43.4,
+   "ema200": 42.85,
+   "rsi": 55.2,
+   "rs_1m_vs_spy": 1.6,
    "rs_3m_vs_spy": 7.1
   }
  ],
- "genere_le": "2026-12-09T03:14:25+01:00"
+ "genere_le": "2026-12-09T05:52:16+01:00"
 }
