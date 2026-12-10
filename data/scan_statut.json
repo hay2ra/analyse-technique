@@ -11,13 +11,13 @@
   "R2": 0,
   "R3": 116
  },
- "genere_le": "2026-12-09T22:25:39+01:00",
+ "genere_le": "2026-12-10T07:02:07+01:00",
  "derniere_seance": "2026-12-09",
  "nb_univers": 518,
  "nb_ok": 514,
  "nb_candidats": 184,
  "nb_candidats_resultats_connus": 184,
- "nb_candidats_resultats_proches": 2,
+ "nb_candidats_resultats_proches": 3,
  "echecs": [
   "FDXF",
   "HONA",

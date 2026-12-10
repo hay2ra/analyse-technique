@@ -6,7 +6,7 @@
   "pct_au_dessus_ema200": 62.4,
   "pct_proches_plus_haut_52s": 5.2,
   "pct_recul_plus_20": 34.6,
-  "pct_hausse_du_jour": 47.8
+  "pct_hausse_du_jour": 48.4
  },
  "indices_et_secteurs": [
   {
@@ -48,47 +48,47 @@
   {
    "ticker": "IWM",
    "nom": "Russell 2000",
-   "cloture": 272.48,
-   "var_jour_pct": 0.74,
+   "cloture": 272.44,
+   "var_jour_pct": 0.72,
    "perf_1s": -1.6,
    "perf_1m": -3.6,
-   "perf_3m": -5.0,
+   "perf_3m": -5.1,
    "recul_pct": -10.5,
    "au_dessus_ema20": false,
    "au_dessus_ema50": false,
    "au_dessus_ema200": false,
    "ema20": 273.11,
    "ema50": 276.32,
-   "ema200": 275.39,
-   "rsi": 48.3,
-   "rs_1m_vs_spy": 0.2,
+   "ema200": 275.38,
+   "rsi": 48.2,
+   "rs_1m_vs_spy": 0.1,
    "rs_3m_vs_spy": -0.9
   },
   {
    "ticker": "^VIX",
    "nom": "VIX",
-   "cloture": 20.65,
-   "var_jour_pct": -5.41,
-   "perf_1s": 12.4,
-   "perf_1m": 6.1,
-   "perf_3m": 30.4,
-   "recul_pct": -48.4,
+   "cloture": 20.73,
+   "var_jour_pct": -5.04,
+   "perf_1s": 12.8,
+   "perf_1m": 6.5,
+   "perf_3m": 30.9,
+   "recul_pct": -48.2,
    "au_dessus_ema20": false,
    "au_dessus_ema50": false,
    "au_dessus_ema200": true,
-   "ema20": 22.3,
+   "ema20": 22.31,
    "ema50": 20.88,
    "ema200": 18.71,
-   "rsi": 47.5
+   "rsi": 47.7
   },
   {
    "ticker": "XLK",
    "nom": "Technologie",
-   "cloture": 160.84,
-   "var_jour_pct": 0.81,
+   "cloture": 160.87,
+   "var_jour_pct": 0.83,
    "perf_1s": -2.0,
    "perf_1m": -5.9,
-   "perf_3m": -13.1,
+   "perf_3m": -13.0,
    "recul_pct": -20.9,
    "au_dessus_ema20": false,
    "au_dessus_ema50": false,
@@ -97,7 +97,7 @@
    "ema50": 172.04,
    "ema200": 170.8,
    "rsi": 44.4,
-   "rs_1m_vs_spy": -2.2,
+   "rs_1m_vs_spy": -2.1,
    "rs_3m_vs_spy": -8.9
   },
   {
@@ -255,8 +255,8 @@
   {
    "ticker": "XLB",
    "nom": "Matériaux",
-   "cloture": 51.77,
-   "var_jour_pct": 1.25,
+   "cloture": 51.78,
+   "var_jour_pct": 1.27,
    "perf_1s": 0.4,
    "perf_1m": -2.2,
    "perf_3m": 2.5,
@@ -267,7 +267,7 @@
    "ema20": 51.51,
    "ema50": 51.35,
    "ema200": 50.31,
-   "rsi": 51.9,
+   "rsi": 52.0,
    "rs_1m_vs_spy": 1.5,
    "rs_3m_vs_spy": 6.6
   },
@@ -310,5 +310,5 @@
    "rs_3m_vs_spy": 7.7
   }
  ],
- "genere_le": "2026-12-09T22:25:39+01:00"
+ "genere_le": "2026-12-10T07:02:07+01:00"
 }
