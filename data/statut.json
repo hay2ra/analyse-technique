@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-11T17:52:37+01:00",
+ "genere_le": "2026-12-11T22:19:22+01:00",
  "nb_ok": 93,
  "nb_echecs": 0,
  "echecs": [],
@@ -99,8 +99,7 @@
   "BTC-EUR": "2026-12-11"
  },
  "signaux_achat": [
-  "AIR.PA",
-  "SHOP"
+  "AIR.PA"
  ],
  "parametres": {
   "confirmation_rsi": true,
