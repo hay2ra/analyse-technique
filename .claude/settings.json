@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh api -X POST repos/hay2ra/analyse-technique/actions/workflows/analyse.yml/dispatches -f ref=main -f 'inputs[mode]=auto')",
+      "Bash(gh api -X POST repos/hay2ra/analyse-technique/actions/workflows/analyse.yml/dispatches -f ref=main)"
+    ]
+  }
+}
