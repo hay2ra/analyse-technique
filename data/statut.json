@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-14T17:52:46+01:00",
+ "genere_le": "2026-12-14T22:21:59+01:00",
  "nb_ok": 93,
  "nb_echecs": 0,
  "echecs": [],
@@ -98,7 +98,9 @@
   "BZ=F": "2026-12-14",
   "BTC-EUR": "2026-12-14"
  },
- "signaux_achat": [],
+ "signaux_achat": [
+  "KR"
+ ],
  "parametres": {
   "confirmation_rsi": true,
   "confirmation_macd": true,
