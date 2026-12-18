@@ -48,7 +48,7 @@
   {
    "ticker": "IWM",
    "nom": "Russell 2000",
-   "cloture": 266.8,
+   "cloture": 266.81,
    "var_jour_pct": 0.71,
    "perf_1s": 1.8,
    "perf_1m": -0.8,
@@ -67,19 +67,19 @@
   {
    "ticker": "^VIX",
    "nom": "VIX",
-   "cloture": 17.24,
-   "var_jour_pct": -15.41,
-   "perf_1s": -25.8,
-   "perf_1m": -39.4,
-   "perf_3m": 21.3,
-   "recul_pct": -56.9,
+   "cloture": 17.39,
+   "var_jour_pct": -14.67,
+   "perf_1s": -25.2,
+   "perf_1m": -38.9,
+   "perf_3m": 22.4,
+   "recul_pct": -56.6,
    "au_dessus_ema20": false,
    "au_dessus_ema50": false,
    "au_dessus_ema200": false,
-   "ema20": 22.4,
+   "ema20": 22.41,
    "ema50": 21.35,
    "ema200": 19.08,
-   "rsi": 41.8
+   "rsi": 42.0
   },
   {
    "ticker": "XLK",
@@ -122,12 +122,12 @@
   {
    "ticker": "XLC",
    "nom": "Communication",
-   "cloture": 114.01,
-   "var_jour_pct": 2.6,
+   "cloture": 113.99,
+   "var_jour_pct": 2.58,
    "perf_1s": 2.7,
    "perf_1m": 8.0,
-   "perf_3m": -0.6,
-   "recul_pct": -4.4,
+   "perf_3m": -0.7,
+   "recul_pct": -4.5,
    "au_dessus_ema20": true,
    "au_dessus_ema50": true,
    "au_dessus_ema200": true,
@@ -198,8 +198,8 @@
   {
    "ticker": "XLF",
    "nom": "Finance",
-   "cloture": 54.92,
-   "var_jour_pct": 1.24,
+   "cloture": 54.91,
+   "var_jour_pct": 1.22,
    "perf_1s": 1.1,
    "perf_1m": -2.7,
    "perf_3m": -1.8,
@@ -210,7 +210,7 @@
    "ema20": 55.28,
    "ema50": 55.84,
    "ema200": 54.74,
-   "rsi": 46.0,
+   "rsi": 45.9,
    "rs_1m_vs_spy": -2.3,
    "rs_3m_vs_spy": 4.2
   },
@@ -236,11 +236,11 @@
   {
    "ticker": "XLE",
    "nom": "Énergie",
-   "cloture": 60.07,
-   "var_jour_pct": 2.35,
+   "cloture": 60.05,
+   "var_jour_pct": 2.32,
    "perf_1s": 2.1,
    "perf_1m": -2.0,
-   "perf_3m": -3.8,
+   "perf_3m": -3.9,
    "recul_pct": -14.4,
    "au_dessus_ema20": false,
    "au_dessus_ema50": false,
@@ -248,7 +248,7 @@
    "ema20": 60.76,
    "ema50": 62.23,
    "ema200": 59.14,
-   "rsi": 44.6,
+   "rsi": 44.5,
    "rs_1m_vs_spy": -1.6,
    "rs_3m_vs_spy": 2.1
   },
@@ -310,5 +310,5 @@
    "rs_3m_vs_spy": 10.0
   }
  ],
- "genere_le": "2026-12-18T22:27:22+01:00"
+ "genere_le": "2026-12-19T00:48:46+01:00"
 }
