@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-18T17:52:30+01:00",
+ "genere_le": "2026-12-18T22:22:40+01:00",
  "nb_ok": 93,
  "nb_echecs": 0,
  "echecs": [],
@@ -108,12 +108,10 @@
   "V",
   "BRK-B",
   "ABT",
-  "DXCM",
   "RTX",
   "HON",
-  "UPS",
   "KR",
-  "SBUX",
+  "PG",
   "FTSEMIB.MI",
   "^TNX"
  ],
