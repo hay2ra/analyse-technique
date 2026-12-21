@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-21T17:52:30+01:00",
+ "genere_le": "2026-12-21T22:22:28+01:00",
  "nb_ok": 93,
  "nb_echecs": 0,
  "echecs": [],
@@ -103,10 +103,11 @@
   "ETZ.PA",
   "BNP.PA",
   "UCG.MI",
-  "AMZN",
   "V",
+  "BRK-B",
   "ABT",
   "DXCM",
+  "COP",
   "RTX",
   "HON",
   "UPS",
@@ -114,6 +115,7 @@
   "FTSEMIB.MI",
   "^STOXX",
   "^GDAXI",
+  "^GSPC",
   "^TNX"
  ],
  "parametres": {
