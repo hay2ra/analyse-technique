@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-23T17:52:17+01:00",
+ "genere_le": "2026-12-23T22:22:25+01:00",
  "nb_ok": 93,
  "nb_echecs": 0,
  "echecs": [],
@@ -106,13 +106,18 @@
   "BNP.PA",
   "BAYN.DE",
   "ABT",
+  "DXCM",
+  "PYPL",
   "XOM",
   "CVX",
   "COP",
+  "HON",
   "UPS",
   "KR",
-  "PG",
+  "SBUX",
+  "SPY",
   "^STOXX",
+  "^GSPC",
   "^TNX"
  ],
  "parametres": {

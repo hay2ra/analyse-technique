@@ -39,7 +39,6 @@ APH,Amphenol,Information Technology,SP500
 APO,Apollo Global Management,Financials,SP500
 APP,AppLovin,Communication Services,SP500
 APTV,Aptiv,Consumer Discretionary,SP500
-ARE,Alexandria Real Estate Equities,Real Estate,SP500
 ARES,Ares Management,Financials,SP500
 ATO,Atmos Energy,Utilities,SP500
 AVGO,Broadcom,Information Technology,SP500
@@ -281,6 +280,7 @@ LIN,Linde plc,Materials,SP500
 LITE,Lumentum,Information Technology,SP500
 LLY,Lilly (Eli),Health Care,SP500
 LMT,Lockheed Martin,Industrials,SP500
+LNG,Cheniere Energy,Energy,SP500
 LNT,Alliant Energy,Utilities,SP500
 LOW,Lowe's,Consumer Discretionary,SP500
 LRCX,Lam Research,Information Technology,SP500
@@ -307,7 +307,6 @@ MLM,Martin Marietta Materials,Materials,SP500
 MMM,3M,Industrials,SP500
 MNST,Monster Beverage,Consumer Staples,SP500
 MO,Altria,Consumer Staples,SP500
-MOS,Mosaic Company (The),Materials,SP500
 MPC,Marathon Petroleum,Energy,SP500
 MPWR,Monolithic Power Systems,Information Technology,SP500
 MRK,Merck & Co.,Health Care,SP500
@@ -391,6 +390,7 @@ RJF,Raymond James Financial,Financials,SP500
 RKT,Rocket Companies,Financials,SP500
 RL,Ralph Lauren Corporation,Consumer Discretionary,SP500
 RMD,ResMed,Health Care,SP500
+ROIV,Roivant Sciences,Health Care,SP500
 ROK,Rockwell Automation,Industrials,SP500
 ROL,"Rollins, Inc.",Industrials,SP500
 ROP,Roper Technologies,Information Technology,SP500
