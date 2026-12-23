@@ -49,6 +49,12 @@ def telecharger(tickers):
     df = yf.download(sorted(tickers), period="5d", interval="5m", group_by="ticker",
                      auto_adjust=False, prepost=False, progress=False, threads=True)
     series = {}
+    for t in [t for t in tickers if t not in df or not df[t]["Close"].notna().any()]:
+        try:                                  # raté en parallèle : on réessaie seul
+            df = df.drop(columns=t, level=0, errors="ignore").join(
+                yf.download([t], period="5d", interval="5m", group_by="ticker", auto_adjust=False, progress=False, threads=False), how="outer")
+        except Exception:
+            continue
     for t in tickers:
         try:
             s = df[t]["Close"].dropna()
@@ -60,8 +66,14 @@ def telecharger(tickers):
     return series
 
 
+def variation(s):
+    """Variation sur 24 h, en %."""
+    avant = s[s.index <= s.index[-1] - timedelta(hours=24)]
+    return round((float(s.iloc[-1]) / float(avant.iloc[-1]) - 1) * 100, 2) if len(avant) else None
+
+
 def nombre(v):
-    d = 3 if abs(v) < 10 else 0 if abs(v) >= 10000 else 2
+    d = 5 if abs(v) < 0.1 else 3 if abs(v) < 10 else 0 if abs(v) >= 10000 else 2
     return f"{v:,.{d}f}".replace(",", " ").replace(".", ",")
 
 
@@ -173,7 +185,8 @@ def passage(etat, vus, amorce):
             vus.pop(a["id"], None)
     ecrire(ETAT, etat)
     ecrire(CRYPTO, {"devise": "USD", "le": maintenant.isoformat(timespec="minutes"),
-                    "cours": {k: round(float(series[t].iloc[-1]), 6) for k, t in CRYPTOS.items() if t in series}})
+                    "cours": {k: round(float(series[t].iloc[-1]), 6) for k, t in CRYPTOS.items() if t in series},
+                    "jour": {k: v for k, t in CRYPTOS.items() if t in series and (v := variation(series[t])) is not None}})
     return nouvelles, series, alertes
 
 
