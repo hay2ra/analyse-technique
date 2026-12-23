@@ -1,0 +1,48 @@
+name: Alertes de cours
+
+# Surveille alertes.json toutes les 10 minutes de 8h55 à 22h05 (Paris) et envoie
+# une notification push via ntfy. Lancé chaque matin de semaine par une tâche
+# planifiée Claude ; le cron GitHub (souvent en retard) n'est qu'un secours.
+# Un job GitHub dure 6 h au plus : il se relance lui-même jusqu'au soir.
+on:
+  schedule:
+    - cron: "10 7 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "jour = surveiller jusqu'à 22h05 ; test = un passage et une notification de test"
+        type: choice
+        options: [jour, test]
+        default: jour
+
+permissions:
+  contents: write
+  actions: write
+
+# Une seule surveillance à la fois ; un doublon attend puis constate qu'il n'a rien à faire.
+concurrency:
+  group: alertes
+  cancel-in-progress: false
+
+jobs:
+  surveiller:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -q "yfinance>=1.7.0" requests
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898293+github-actions[bot]@users.noreply.github.com"
+      - name: Surveiller
+        id: boucle
+        run: python alertes.py ${{ inputs.mode == 'test' && '--test' || '--jusqua 22:05' }}
+      - name: Relancer pour la suite de la journée
+        if: steps.boucle.outputs.relancer == 'true'
+        run: gh workflow run alertes.yml --ref main -f mode=jour

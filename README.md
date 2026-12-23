@@ -12,6 +12,13 @@ Ces lancements viennent de deux tâches planifiées Claude (lundi au vendredi) q
 déclenchent le workflow en mode `auto`. Les crons GitHub du workflow restent en
 secours, mais GitHub les retarde souvent de plusieurs heures.
 
+## Alertes de cours (push)
+`alertes.yml` surveille les niveaux de `alertes.json` toutes les 10 minutes, de 8h55 à
+22h05 (Paris), et envoie une notification via [ntfy](https://ntfy.sh). Le sujet ntfy est
+dans le secret GitHub `NTFY_TOPIC` (Settings → Secrets and variables → Actions).
+`alertes.json` est mis à jour par les tâches planifiées Claude depuis l'app de suivi :
+il ne contient que des niveaux de cours, jamais de quantités ni de montants.
+
 ## Fichiers produits (`data/`)
 | Fichier | Contenu |
 |---|---|

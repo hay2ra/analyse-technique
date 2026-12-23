@@ -1,0 +1,782 @@
+[
+ {
+  "id": "a1",
+  "nom": "Intesa Sanpaolo",
+  "yahoo": "ISP.MI",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 5.62,
+  "libelle": "Palier 2 · Fib 0,618",
+  "note": "Achat"
+ },
+ {
+  "id": "a2",
+  "nom": "Intesa Sanpaolo",
+  "yahoo": "ISP.MI",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 5.87,
+  "libelle": "Palier 1 · Fib 0,5",
+  "note": "Achat"
+ },
+ {
+  "id": "a3",
+  "nom": "Safran",
+  "yahoo": "SAF.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 259.0,
+  "libelle": "Invalidation (hebdo)",
+  "note": "Invalidation"
+ },
+ {
+  "id": "a4",
+  "nom": "Safran",
+  "yahoo": "SAF.PA",
+  "devise": "EUR",
+  "sens": "above",
+  "prix": 366.5,
+  "libelle": "Plus haut historique",
+  "note": "Vente"
+ },
+ {
+  "id": "a5",
+  "nom": "Airbus",
+  "yahoo": "AIR.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 181.82,
+  "libelle": "Palier 2 · Fib 0,618",
+  "note": "Achat"
+ },
+ {
+  "id": "a6",
+  "nom": "Airbus",
+  "yahoo": "AIR.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 190.0,
+  "libelle": "Palier 1 · Fib 0,5",
+  "note": "Achat"
+ },
+ {
+  "id": "a7",
+  "nom": "La Française de l'Énergie",
+  "yahoo": "FDE.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 12.76,
+  "libelle": "Sortie totale",
+  "note": "Invalidation"
+ },
+ {
+  "id": "a8",
+  "nom": "La Française de l'Énergie",
+  "yahoo": "FDE.PA",
+  "devise": "EUR",
+  "sens": "above",
+  "prix": 22.5,
+  "libelle": "Vente de la moitié",
+  "note": "Vente"
+ },
+ {
+  "id": "a9",
+  "nom": "2CRSi",
+  "yahoo": "AL2SI.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 13.8,
+  "libelle": "Sortie du solde (clôture)",
+  "note": "Invalidation"
+ },
+ {
+  "id": "a10",
+  "nom": "2CRSi",
+  "yahoo": "AL2SI.PA",
+  "devise": "EUR",
+  "sens": "above",
+  "prix": 18.0,
+  "libelle": "Vente de 14 titres",
+  "note": "Vente"
+ },
+ {
+  "id": "a11",
+  "nom": "STMicroelectronics",
+  "yahoo": "STMPA.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 40.88,
+  "libelle": "EMA50 · retour à Alléger",
+  "note": "Invalidation"
+ },
+ {
+  "id": "a12",
+  "nom": "Webuild",
+  "yahoo": "WBD.MI",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 1.806,
+  "libelle": "Plus bas annuel",
+  "note": "Invalidation"
+ },
+ {
+  "id": "a13",
+  "nom": "Air Liquide",
+  "yahoo": "AI.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 165.0,
+  "libelle": "Invalidation",
+  "note": "Invalidation"
+ },
+ {
+  "id": "a14",
+  "nom": "Air Liquide",
+  "yahoo": "AI.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 169.5,
+  "libelle": "Palier · Fib 0,5-0,618",
+  "note": "Achat"
+ },
+ {
+  "id": "a15",
+  "nom": "Capital B",
+  "yahoo": "ALCPB.PA",
+  "devise": "EUR",
+  "sens": "above",
+  "prix": 3.0,
+  "libelle": "Zone de vente",
+  "note": "Vente"
+ },
+ {
+  "id": "a16",
+  "nom": "Alphabet A",
+  "yahoo": "GOOGL",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 245.0,
+  "libelle": "P2 · S2 237-245 $",
+  "note": "Achat"
+ },
+ {
+  "id": "a17",
+  "nom": "Amazon",
+  "yahoo": "AMZN",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 262.0,
+  "libelle": "Limite P1",
+  "note": "Achat"
+ },
+ {
+  "id": "a18",
+  "nom": "Amazon",
+  "yahoo": "AMZN",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 247.5,
+  "libelle": "P1 · S1 244-251 $",
+  "note": "Achat"
+ },
+ {
+  "id": "a19",
+  "nom": "Amazon",
+  "yahoo": "AMZN",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 229.5,
+  "libelle": "P2 · S2 226-233 $",
+  "note": "Achat"
+ },
+ {
+  "id": "a20",
+  "nom": "Amazon",
+  "yahoo": "AMZN",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 201.5,
+  "libelle": "P3 · S3 198-205 $",
+  "note": "Achat"
+ },
+ {
+  "id": "a21",
+  "nom": "NVIDIA",
+  "yahoo": "NVDA",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 131.0,
+  "libelle": "Limite P1 (1 titre)",
+  "note": "Achat"
+ },
+ {
+  "id": "a22",
+  "nom": "NVIDIA",
+  "yahoo": "NVDA",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 123.5,
+  "libelle": "P1 · S2 121-126 $",
+  "note": "Achat"
+ },
+ {
+  "id": "a23",
+  "nom": "NVIDIA",
+  "yahoo": "NVDA",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 103.0,
+  "libelle": "P2 · S3 101-105 $",
+  "note": "Achat"
+ },
+ {
+  "id": "a24",
+  "nom": "Microsoft",
+  "yahoo": "MSFT",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 440.0,
+  "libelle": "Limite P1",
+  "note": "Achat"
+ },
+ {
+  "id": "a25",
+  "nom": "Microsoft",
+  "yahoo": "MSFT",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 424.0,
+  "libelle": "P1 · S3 418-430 $",
+  "note": "Achat"
+ },
+ {
+  "id": "a26",
+  "nom": "SpaceX",
+  "yahoo": "SPCX",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 132.0,
+  "libelle": "P1 · E1 127,5-132 $",
+  "note": "Achat"
+ },
+ {
+  "id": "a27",
+  "nom": "Visa A",
+  "yahoo": "V",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 369.0,
+  "libelle": "P1 · S1 357-369 $",
+  "note": "Achat"
+ },
+ {
+  "id": "a28",
+  "nom": "Broadcom",
+  "yahoo": "AVGO",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 297.0,
+  "libelle": "P1 · S1 288-297 $",
+  "note": "Achat"
+ },
+ {
+  "id": "a29",
+  "nom": "Berkshire Hathaway B",
+  "yahoo": "BRK-B",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 513.0,
+  "libelle": "P1 · S1 497-513 $",
+  "note": "Achat"
+ },
+ {
+  "id": "a30",
+  "nom": "Quantum Computing ETF",
+  "yahoo": "QUTM.DE",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 23.4,
+  "libelle": "Limite P3",
+  "note": "Achat"
+ },
+ {
+  "id": "a31",
+  "nom": "Quantum Computing ETF",
+  "yahoo": "QUTM.DE",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 22.55,
+  "libelle": "P3 · EMA50 (tendance)",
+  "note": "Achat"
+ },
+ {
+  "id": "a32",
+  "nom": "Quantum Computing ETF",
+  "yahoo": "QUTM.DE",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 18.95,
+  "libelle": "P1 · S1 18,6-19,3 €",
+  "note": "Achat"
+ },
+ {
+  "id": "a33",
+  "nom": "Netflix",
+  "yahoo": "NFLX",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 56.0,
+  "libelle": "P1 · S1 54-56 $",
+  "note": "Achat"
+ },
+ {
+  "id": "a34",
+  "nom": "Space Innovators ETF",
+  "yahoo": "JEDI.DE",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 65.5,
+  "libelle": "Limite P3",
+  "note": "Achat"
+ },
+ {
+  "id": "a35",
+  "nom": "Space Innovators ETF",
+  "yahoo": "JEDI.DE",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 64.04,
+  "libelle": "P3 · EMA50 (tendance)",
+  "note": "Achat"
+ },
+ {
+  "id": "a36",
+  "nom": "Space Innovators ETF",
+  "yahoo": "JEDI.DE",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 54.5,
+  "libelle": "P1 · S1 53,5-55,5 €",
+  "note": "Achat"
+ },
+ {
+  "id": "a37",
+  "nom": "Xiaomi",
+  "yahoo": "1810.HK",
+  "devise": "HKD",
+  "sens": "below",
+  "prix": 24.6,
+  "libelle": "Limite P1",
+  "note": "Achat"
+ },
+ {
+  "id": "a38",
+  "nom": "Xiaomi",
+  "yahoo": "1810.HK",
+  "devise": "HKD",
+  "sens": "below",
+  "prix": 24.0,
+  "libelle": "P1 · S1 23,6-24,4 HK$",
+  "note": "Achat"
+ },
+ {
+  "id": "a39",
+  "nom": "Henry Schein",
+  "yahoo": "HSIC",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 78.48,
+  "libelle": "Stop",
+  "note": "Invalidation"
+ },
+ {
+  "id": "a40",
+  "nom": "Henry Schein",
+  "yahoo": "HSIC",
+  "devise": "USD",
+  "sens": "above",
+  "prix": 93.64,
+  "libelle": "Suiveur +10 % à activer",
+  "note": "Stop à remonter"
+ },
+ {
+  "id": "a41",
+  "nom": "Monster Beverage",
+  "yahoo": "MNST",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 41.03,
+  "libelle": "Stop",
+  "note": "Invalidation"
+ },
+ {
+  "id": "a42",
+  "nom": "Monster Beverage",
+  "yahoo": "MNST",
+  "devise": "USD",
+  "sens": "above",
+  "prix": 50.06,
+  "libelle": "Suiveur +10 % à activer",
+  "note": "Stop à remonter"
+ },
+ {
+  "id": "a43",
+  "nom": "AT&T",
+  "yahoo": "T",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 19.87,
+  "libelle": "Stop",
+  "note": "Invalidation"
+ },
+ {
+  "id": "a44",
+  "nom": "AT&T",
+  "yahoo": "T",
+  "devise": "USD",
+  "sens": "above",
+  "prix": 24.81,
+  "libelle": "Suiveur +10 % à activer",
+  "note": "Stop à remonter"
+ },
+ {
+  "id": "a45",
+  "nom": "Stanley Black & Decker",
+  "yahoo": "SWK",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 85.68,
+  "libelle": "Stop",
+  "note": "Invalidation"
+ },
+ {
+  "id": "a46",
+  "nom": "Stanley Black & Decker",
+  "yahoo": "SWK",
+  "devise": "USD",
+  "sens": "above",
+  "prix": 109.82,
+  "libelle": "Suiveur +10 % à activer",
+  "note": "Stop à remonter"
+ },
+ {
+  "id": "a47",
+  "nom": "Bitcoin",
+  "yahoo": "BTC-USD",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 50000,
+  "libelle": "Haut de ta zone 44 000-50 000 $",
+  "note": "Achat"
+ },
+ {
+  "id": "a48",
+  "nom": "Bitcoin",
+  "yahoo": "BTC-USD",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 44000,
+  "libelle": "Bas de ta zone 44 000-50 000 $",
+  "note": "Achat"
+ },
+ {
+  "id": "a49",
+  "nom": "Defense (VanEck)",
+  "yahoo": "DFEN.DE",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 57.0,
+  "libelle": "P2 : limite",
+  "note": "Achat"
+ },
+ {
+  "id": "a50",
+  "nom": "Defense (VanEck)",
+  "yahoo": "DFEN.DE",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 52.13,
+  "libelle": "P1 : Fib 0,5 (provisoire)",
+  "note": "Achat"
+ },
+ {
+  "id": "a51",
+  "nom": "Legrand",
+  "yahoo": "LR.PA",
+  "devise": "EUR",
+  "sens": "above",
+  "prix": 140.1,
+  "libelle": "Cassure",
+  "note": "Deux clôtures au-dessus : préparer la T3 sur retour"
+ },
+ {
+  "id": "a52",
+  "nom": "Legrand",
+  "yahoo": "LR.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 131.5,
+  "libelle": "T1 · MM50",
+  "note": "Acheter 1 titre si RSI > 40"
+ },
+ {
+  "id": "a53",
+  "nom": "Legrand",
+  "yahoo": "LR.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 124.9,
+  "libelle": "T2 · Fibo 0,5",
+  "note": "Seulement sur bougie de retournement"
+ },
+ {
+  "id": "a54",
+  "nom": "Legrand",
+  "yahoo": "LR.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 121.4,
+  "libelle": "Invalidation",
+  "note": "Clôture dessous : sortir"
+ },
+ {
+  "id": "a55",
+  "nom": "Andritz",
+  "yahoo": "ANDR.VI",
+  "devise": "EUR",
+  "sens": "above",
+  "prix": 87.7,
+  "libelle": "Record",
+  "note": "Cassure : ne pas acheter la bougie"
+ },
+ {
+  "id": "a56",
+  "nom": "Andritz",
+  "yahoo": "ANDR.VI",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 81.5,
+  "libelle": "T1 · MM50",
+  "note": "Acheter 1 titre si RSI > 40"
+ },
+ {
+  "id": "a57",
+  "nom": "Andritz",
+  "yahoo": "ANDR.VI",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 76.5,
+  "libelle": "T2 · Fibo 0,382",
+  "note": "Renfort principal si RSI repasse > 40"
+ },
+ {
+  "id": "a58",
+  "nom": "Andritz",
+  "yahoo": "ANDR.VI",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 72.75,
+  "libelle": "T3 · Fibo 0,5",
+  "note": "Seulement si RSI > 40 et MACD croisé"
+ },
+ {
+  "id": "a59",
+  "nom": "Andritz",
+  "yahoo": "ANDR.VI",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 69.2,
+  "libelle": "Invalidation",
+  "note": "Clôture dessous : plan annulé"
+ },
+ {
+  "id": "a60",
+  "nom": "Poste Italiane",
+  "yahoo": "PST.MI",
+  "devise": "EUR",
+  "sens": "above",
+  "prix": 25.84,
+  "libelle": "Cassure",
+  "note": "Deux clôtures au-dessus : préparer la T3 sur retour"
+ },
+ {
+  "id": "a61",
+  "nom": "Poste Italiane",
+  "yahoo": "PST.MI",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 24.25,
+  "libelle": "T1 · Fibo 0,5",
+  "note": "Acheter 5 titres si RSI > 40"
+ },
+ {
+  "id": "a62",
+  "nom": "Poste Italiane",
+  "yahoo": "PST.MI",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 23.45,
+  "libelle": "T2 · golden zone",
+  "note": "Seulement sur bougie de retournement"
+ },
+ {
+  "id": "a63",
+  "nom": "Poste Italiane",
+  "yahoo": "PST.MI",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 23.15,
+  "libelle": "Invalidation",
+  "note": "Clôture dessous : sortir"
+ },
+ {
+  "id": "a64",
+  "nom": "Schneider Electric",
+  "yahoo": "SU.PA",
+  "devise": "EUR",
+  "sens": "above",
+  "prix": 240,
+  "libelle": "Résistance ABO / EMA50",
+  "note": "Deux clôtures au-dessus : T3"
+ },
+ {
+  "id": "a65",
+  "nom": "Schneider Electric",
+  "yahoo": "SU.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 230,
+  "libelle": "T1",
+  "note": "Ordre limité, pas de poursuite au-dessus de 233 €"
+ },
+ {
+  "id": "a66",
+  "nom": "Schneider Electric",
+  "yahoo": "SU.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 225.2,
+  "libelle": "T2 · Fibo 0,618",
+  "note": "Vérifier RSI > 40 et MACD avant d'acheter"
+ },
+ {
+  "id": "a67",
+  "nom": "Schneider Electric",
+  "yahoo": "SU.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 215.5,
+  "libelle": "Invalidation",
+  "note": "Clôture dessous : stop renforts"
+ },
+ {
+  "id": "a68",
+  "nom": "NVIDIA",
+  "yahoo": "NVDA",
+  "devise": "USD",
+  "sens": "above",
+  "prix": 145.93,
+  "libelle": "Cassure du rebond",
+  "note": "Au-dessus : reprise à confirmer"
+ },
+ {
+  "id": "a69",
+  "nom": "NVIDIA",
+  "yahoo": "NVDA",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 118.25,
+  "libelle": "Invalidation",
+  "note": "Clôture dessous : stop renforts"
+ },
+ {
+  "id": "a70",
+  "nom": "GTT",
+  "yahoo": "GTT.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 205,
+  "libelle": "Limite T1/T2",
+  "note": "Achat"
+ },
+ {
+  "id": "a71",
+  "nom": "GTT",
+  "yahoo": "GTT.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 190,
+  "libelle": "Annulation",
+  "note": "À revoir"
+ },
+ {
+  "id": "a72",
+  "nom": "AXA",
+  "yahoo": "CS.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 46,
+  "libelle": "Zone à surveiller",
+  "note": "À revoir"
+ },
+ {
+  "id": "a73",
+  "nom": "Eiffage",
+  "yahoo": "FGR.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 106.5,
+  "libelle": "Support majeur",
+  "note": "À revoir"
+ },
+ {
+  "id": "a74",
+  "nom": "ETF Défense Europe (BNP)",
+  "yahoo": "GUARD.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 11.2,
+  "libelle": "Palier 1 · Fib 0,5",
+  "note": "Achat"
+ },
+ {
+  "id": "a75",
+  "nom": "Munich Re",
+  "yahoo": "MUV2.DE",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 520,
+  "libelle": "Palier 1 · Fib 0,5",
+  "note": "Achat"
+ },
+ {
+  "id": "a76",
+  "nom": "Allianz",
+  "yahoo": "ALV.DE",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 411.9,
+  "libelle": "Palier 1 · Fib 0,5",
+  "note": "Achat"
+ },
+ {
+  "id": "a77",
+  "nom": "Wolters Kluwer",
+  "yahoo": "WKL.AS",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 76.6,
+  "libelle": "Palier 1 · Fib 0,5",
+  "note": "Achat"
+ },
+ {
+  "id": "a78",
+  "nom": "LVMH",
+  "yahoo": "MC.PA",
+  "devise": "EUR",
+  "sens": "above",
+  "prix": 375,
+  "libelle": "Retour au-dessus de 375 €",
+  "note": "À revoir"
+ }
+]
