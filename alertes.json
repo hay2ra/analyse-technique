@@ -37,7 +37,7 @@
   "sens": "below",
   "prix": 131.5,
   "libelle": "T1 · MM50",
-  "note": "Acheter 1 titre si RSI > 40"
+  "note": "Acheter si RSI > 40"
  },
  {
   "id": "a53",
@@ -77,7 +77,7 @@
   "sens": "below",
   "prix": 81.5,
   "libelle": "T1 · MM50",
-  "note": "Acheter 1 titre si RSI > 40"
+  "note": "Acheter si RSI > 40"
  },
  {
   "id": "a57",
@@ -127,7 +127,7 @@
   "sens": "below",
   "prix": 24.25,
   "libelle": "T1 · Fibo 0,5",
-  "note": "Acheter 5 titres si RSI > 40"
+  "note": "Acheter si RSI > 40"
  },
  {
   "id": "a62",
@@ -380,22 +380,22 @@
   "note": "Achat"
  },
  {
-  "id": "cto:DFEN_DE:52.13:b",
+  "id": "cto:DFEN_DE:52.29:b",
   "nom": "Defense (VanEck)",
   "yahoo": "DFEN.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 52.13,
+  "prix": 52.29,
   "libelle": "P1 : Fib 0,5 (provisoire)",
   "note": "Achat"
  },
  {
-  "id": "cto:DFEN_DE:53.08:b",
+  "id": "cto:DFEN_DE:52.71:b",
   "nom": "Defense (VanEck)",
   "yahoo": "DFEN.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 53.08,
+  "prix": 52.71,
   "libelle": "P3 : EMA200",
   "note": "Achat"
  },
@@ -430,12 +430,12 @@
   "note": "Achat"
  },
  {
-  "id": "cto:JEDI_DE:64.04:b",
+  "id": "cto:JEDI_DE:63.9:b",
   "nom": "Space Innovators ETF",
   "yahoo": "JEDI.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 64.04,
+  "prix": 63.9,
   "libelle": "P3 · EMA50 (tendance)",
   "note": "Achat"
  },
@@ -500,16 +500,6 @@
   "note": "Achat"
  },
  {
-  "id": "cto:NVDA:131:b",
-  "nom": "NVIDIA",
-  "yahoo": "NVDA",
-  "devise": "USD",
-  "sens": "below",
-  "prix": 131.0,
-  "libelle": "Limite P1 (1 titre)",
-  "note": "Achat"
- },
- {
   "id": "cto:QUTM_DE:18.95:b",
   "nom": "Quantum Computing ETF",
   "yahoo": "QUTM.DE",
@@ -520,12 +510,12 @@
   "note": "Achat"
  },
  {
-  "id": "cto:QUTM_DE:22.55:b",
+  "id": "cto:QUTM_DE:22.5:b",
   "nom": "Quantum Computing ETF",
   "yahoo": "QUTM.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 22.55,
+  "prix": 22.5,
   "libelle": "P3 · EMA50 (tendance)",
   "note": "Achat"
  },
@@ -616,7 +606,7 @@
   "devise": "EUR",
   "sens": "above",
   "prix": 18.0,
-  "libelle": "Vente de 14 titres",
+  "libelle": "Vente",
   "note": "Vente"
  },
  {
