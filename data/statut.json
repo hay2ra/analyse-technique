@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-24T17:52:08+01:00",
+ "genere_le": "2026-12-24T22:22:40+01:00",
  "nb_ok": 93,
  "nb_echecs": 0,
  "echecs": [],
@@ -103,6 +103,8 @@
   "ISP.MI",
   "NWL.MI",
   "BAYN.DE",
+  "MRK",
+  "GILD",
   "ABT",
   "MDT",
   "DXCM",
