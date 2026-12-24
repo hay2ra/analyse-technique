@@ -1,19 +1,22 @@
 {
- "correction": false,
- "indices_sous_ema50": [],
- "plafond_risque_usd": 120,
- "r3_autorise": false,
+ "correction": true,
+ "indices_sous_ema50": [
+  "SPY",
+  "QQQ"
+ ],
+ "plafond_risque_usd": 60,
+ "r3_autorise": true,
  "pistes": {
-  "R1": 14,
-  "R2": 20,
-  "R3": 170
+  "R1": 19,
+  "R2": 17,
+  "R3": 178
  },
- "genere_le": "2026-12-24T01:27:38+01:00",
- "derniere_seance": "2026-12-23",
+ "genere_le": "2026-12-24T02:36:17+01:00",
+ "derniere_seance": "2026-12-22",
  "nb_univers": 503,
  "nb_ok": 500,
- "nb_candidats": 200,
- "nb_candidats_resultats_connus": 200,
+ "nb_candidats": 213,
+ "nb_candidats_resultats_connus": 213,
  "nb_candidats_resultats_proches": 0,
  "echecs": [
   "FDXF",
