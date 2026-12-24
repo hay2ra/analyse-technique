@@ -380,22 +380,22 @@
   "note": "Achat"
  },
  {
-  "id": "cto:DFEN_DE:52.29:b",
+  "id": "cto:DFEN_DE:52.32:b",
   "nom": "Defense (VanEck)",
   "yahoo": "DFEN.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 52.29,
+  "prix": 52.32,
   "libelle": "P1 : Fib 0,5 (provisoire)",
   "note": "Achat"
  },
  {
-  "id": "cto:DFEN_DE:52.71:b",
+  "id": "cto:DFEN_DE:53.19:b",
   "nom": "Defense (VanEck)",
   "yahoo": "DFEN.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 52.71,
+  "prix": 53.19,
   "libelle": "P3 : EMA200",
   "note": "Achat"
  },
@@ -430,12 +430,12 @@
   "note": "Achat"
  },
  {
-  "id": "cto:JEDI_DE:63.9:b",
+  "id": "cto:JEDI_DE:64.43:b",
   "nom": "Space Innovators ETF",
   "yahoo": "JEDI.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 63.9,
+  "prix": 64.43,
   "libelle": "P3 · EMA50 (tendance)",
   "note": "Achat"
  },
@@ -510,12 +510,12 @@
   "note": "Achat"
  },
  {
-  "id": "cto:QUTM_DE:22.5:b",
+  "id": "cto:QUTM_DE:22.62:b",
   "nom": "Quantum Computing ETF",
   "yahoo": "QUTM.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 22.5,
+  "prix": 22.62,
   "libelle": "P3 · EMA50 (tendance)",
   "note": "Achat"
  },
@@ -610,12 +610,12 @@
   "note": "Vente"
  },
  {
-  "id": "pea:ALCPB:3:a",
+  "id": "pea:ALCPB:3.2:a",
   "nom": "Capital B",
   "yahoo": "ALCPB.PA",
   "devise": "EUR",
   "sens": "above",
-  "prix": 3.0,
+  "prix": 3.2,
   "libelle": "Zone de vente",
   "note": "Vente"
  },
@@ -680,12 +680,12 @@
   "note": "Vente"
  },
  {
-  "id": "pea:STMPA:40.88:b",
+  "id": "pea:STMPA:40.94:b",
   "nom": "STMicroelectronics",
   "yahoo": "STMPA.PA",
   "devise": "EUR",
   "sens": "below",
-  "prix": 40.88,
+  "prix": 40.94,
   "libelle": "EMA50 · retour à Alléger",
   "note": "Invalidation"
  },
