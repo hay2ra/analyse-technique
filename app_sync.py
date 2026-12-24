@@ -4,6 +4,7 @@
 Le dossier D contient :
   pea.html, cto.html            pages des rapports (bloc JSON report-data)
   swing.json, swing_maj.txt     positions du rapport swing et leur horodatage ISO
+  swing_synthese.json, swing_ordres.json   synthèse et ordres du rapport swing (facultatifs)
   assets.jsonl, lines.jsonl, alerts.jsonl, alertstate.jsonl, rapports.jsonl, meta.jsonl
                                 collections de l'app (db_list, as_file)
 Il écrit dans D/sortie les documents à enregistrer, D/sortie/manifeste.json (liste prête
@@ -90,10 +91,27 @@ def rapport_page(src, d, assets):
             if m:
                 haut = max(float(x.replace(",", ".")) for x in m.groups())
                 alerte(alertes, src, i, haut, "below", r["zone"].split(" (")[0], "Achat")
-    return dict(date=d["date"], at=d["generated_at"], items=items, alerts=alertes), positions, inconnus
+    # ce que l'app affiche dans l'onglet Rapports
+    resume = {k: d[k] for k in ("brief", "tomorrow", "cash", "results", "agenda", "market", "totals", "notes") if d.get(k)}
+    if d.get("alerts"):
+        resume["infos"] = d["alerts"]
+    return dict(date=d["date"], at=d["generated_at"], items=items, alerts=alertes, resume=resume,
+                held=[cle(p["ticker"]) for p in d.get("positions", [])]), positions, inconnus
 
 
-def rapport_swing(rows, maj, assets):
+def public(t):
+    """Retire les quantités : le dépôt est public."""
+    return re.sub(r"\s*\(≈?\s*[\d.,]+\s+(?:titres?|actions?|parts?)\)|(?:\s+de)?\s+≈?\s*[\d.,]+\s+(?:titres?|actions?|parts?)\b", "", t or "")
+
+
+def lire(p):
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+
+
+def rapport_swing(rows, maj, assets, synthese=None, ordres=None):
     items, alertes, positions, inconnus = {}, {}, {}, []
     for p in rows:
         i = cle(p["ticker"])
@@ -111,7 +129,13 @@ def rapport_swing(rows, maj, assets):
             alerte(alertes, "swing", i, p["stop"], "below", "Stop", "Invalidation")
         if p.get("plus_1r") and (p.get("cloture") or 0) < p["plus_1r"]:
             alerte(alertes, "swing", i, p["plus_1r"], "above", (p.get("label_1r") or "+1R") + " atteint", "Stop à remonter")
-    return dict(date=maj[:10], at=maj, items=items, alerts=alertes), positions, inconnus
+    resume = {}
+    if synthese:
+        resume["synthese"] = synthese[0]
+    if ordres is not None:
+        resume["ordres"] = ordres
+    return dict(date=maj[:10], at=maj, items=items, alerts=alertes, resume=resume,
+                held=[cle(p["ticker"]) for p in rows]), positions, inconnus
 
 
 def instant(s):
@@ -153,7 +177,8 @@ def main():
         try:
             if src == "swing":
                 r, pos, inc = rapport_swing(json.loads((d / "swing.json").read_text(encoding="utf-8")),
-                                            (d / "swing_maj.txt").read_text().strip(), A)
+                                            (d / "swing_maj.txt").read_text().strip(), A,
+                                            lire(d / "swing_synthese.json"), lire(d / "swing_ordres.json"))
             else:
                 r, pos, inc = rapport_page(src, page(d / f"{src}.html"), A)
         except Exception as e:
@@ -196,7 +221,7 @@ def main():
         a = A.get(x["asset"])
         if a and x.get("on", True) and not e.get("off") and not e.get("del"):
             liste.append(dict(id=i, nom=a["name"], yahoo=yahoo(x["asset"], a), devise=a["cur"], sens=x["dir"],
-                              prix=x["price"], libelle=x["label"], note=x.get("note", "")))
+                              prix=x["price"], libelle=public(x["label"]), note=public(x.get("note", ""))))
     (Path(__file__).parent / "alertes.json").write_text(json.dumps(liste, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (s / "manifeste.json").write_text(json.dumps(ops, ensure_ascii=False), encoding="utf-8")
     (s / "suppressions.json").write_text(json.dumps(suppr), encoding="utf-8")
