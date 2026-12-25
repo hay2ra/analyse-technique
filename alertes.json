@@ -700,6 +700,16 @@
   "note": "Invalidation"
  },
  {
+  "id": "swing:CSX:45.77:b",
+  "nom": "CSX Corp",
+  "yahoo": "CSX",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 45.77,
+  "libelle": "Stop",
+  "note": "Invalidation"
+ },
+ {
   "id": "swing:HSIC:78.48:b",
   "nom": "Henry Schein",
   "yahoo": "HSIC",
