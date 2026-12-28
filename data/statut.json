@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-28T17:52:15+01:00",
+ "genere_le": "2026-12-28T22:22:14+01:00",
  "nb_ok": 93,
  "nb_echecs": 0,
  "echecs": [],
@@ -103,9 +103,11 @@
   "AI.PA",
   "BAYN.DE",
   "GILD",
+  "DXCM",
   "XOM",
   "CVX",
   "COP",
+  "HON",
   "CSX",
   "KR",
   "KO",
