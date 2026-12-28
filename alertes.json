@@ -300,102 +300,122 @@
   "note": "À revoir"
  },
  {
-  "id": "cto:1810_HK:24.6:b",
+  "id": "cto:1211_HK:60.31:a",
+  "nom": "BYD Co.",
+  "yahoo": "1211.HK",
+  "devise": "HKD",
+  "sens": "above",
+  "prix": 60.31,
+  "libelle": "Sortie · rebond +15 %",
+  "note": "Vente"
+ },
+ {
+  "id": "cto:1211_HK:62.73:a",
+  "nom": "BYD Co.",
+  "yahoo": "1211.HK",
+  "devise": "HKD",
+  "sens": "above",
+  "prix": 62.73,
+  "libelle": "Sortie · EMA50",
+  "note": "Vente"
+ },
+ {
+  "id": "cto:1810_HK:22.46:b",
   "nom": "Xiaomi",
   "yahoo": "1810.HK",
   "devise": "HKD",
   "sens": "below",
-  "prix": 24.6,
-  "libelle": "Limite P1",
+  "prix": 22.46,
+  "libelle": "Support · Fib 0,786",
   "note": "Achat"
  },
  {
-  "id": "cto:1810_HK:24:b",
+  "id": "cto:1810_HK:23.58:b",
   "nom": "Xiaomi",
   "yahoo": "1810.HK",
   "devise": "HKD",
   "sens": "below",
-  "prix": 24.0,
-  "libelle": "P1 · S1 23,6-24,4 HK$",
+  "prix": 23.58,
+  "libelle": "Support · double creux",
   "note": "Achat"
  },
  {
-  "id": "cto:AMZN:201.5:b",
+  "id": "cto:AMZN:200.03:b",
   "nom": "Amazon",
   "yahoo": "AMZN",
   "devise": "USD",
   "sens": "below",
-  "prix": 201.5,
-  "libelle": "P3 · S3 198-205 $",
+  "prix": 200.03,
+  "libelle": "Golden zone · Fib 0,618",
   "note": "Achat"
  },
  {
-  "id": "cto:AMZN:229.5:b",
+  "id": "cto:AMZN:216.68:b",
   "nom": "Amazon",
   "yahoo": "AMZN",
   "devise": "USD",
   "sens": "below",
-  "prix": 229.5,
-  "libelle": "P2 · S2 226-233 $",
+  "prix": 216.68,
+  "libelle": "P1 · Fib 0,5 (un tiers)",
   "note": "Achat"
  },
  {
-  "id": "cto:AMZN:247.5:b",
-  "nom": "Amazon",
-  "yahoo": "AMZN",
-  "devise": "USD",
-  "sens": "below",
-  "prix": 247.5,
-  "libelle": "P1 · S1 244-251 $",
-  "note": "Achat"
- },
- {
-  "id": "cto:AMZN:262:b",
-  "nom": "Amazon",
-  "yahoo": "AMZN",
-  "devise": "USD",
-  "sens": "below",
-  "prix": 262.0,
-  "libelle": "Limite P1",
-  "note": "Achat"
- },
- {
-  "id": "cto:AVGO:297:b",
+  "id": "cto:AVGO:254.1:b",
   "nom": "Broadcom",
   "yahoo": "AVGO",
   "devise": "USD",
   "sens": "below",
-  "prix": 297.0,
-  "libelle": "P1 · S1 288-297 $",
+  "prix": 254.1,
+  "libelle": "Golden zone · Fib 0,618",
   "note": "Achat"
  },
  {
-  "id": "cto:BRK-B:513:b",
+  "id": "cto:AVGO:300.1:b",
+  "nom": "Broadcom",
+  "yahoo": "AVGO",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 300.1,
+  "libelle": "Fib 0,5 · à surveiller",
+  "note": "Achat"
+ },
+ {
+  "id": "cto:BRK-B:449.26:b",
   "nom": "Berkshire Hathaway B",
   "yahoo": "BRK-B",
   "devise": "USD",
   "sens": "below",
-  "prix": 513.0,
-  "libelle": "P1 · S1 497-513 $",
+  "prix": 449.26,
+  "libelle": "Golden zone · Fib 0,618",
   "note": "Achat"
  },
  {
-  "id": "cto:DFEN_DE:52.32:b",
+  "id": "cto:BRK-B:477.45:b",
+  "nom": "Berkshire Hathaway B",
+  "yahoo": "BRK-B",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 477.45,
+  "libelle": "Fib 0,5 · à surveiller",
+  "note": "Achat"
+ },
+ {
+  "id": "cto:DFEN_DE:52.33:b",
   "nom": "Defense (VanEck)",
   "yahoo": "DFEN.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 52.32,
+  "prix": 52.33,
   "libelle": "P1 : Fib 0,5 (provisoire)",
   "note": "Achat"
  },
  {
-  "id": "cto:DFEN_DE:53.19:b",
+  "id": "cto:DFEN_DE:53.24:b",
   "nom": "Defense (VanEck)",
   "yahoo": "DFEN.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 53.19,
+  "prix": 53.24,
   "libelle": "P3 : EMA200",
   "note": "Achat"
  },
@@ -410,123 +430,143 @@
   "note": "Achat"
  },
  {
-  "id": "cto:GOOGL:245:b",
+  "id": "cto:GOOGL:236.84:b",
   "nom": "Alphabet A",
   "yahoo": "GOOGL",
   "devise": "USD",
   "sens": "below",
-  "prix": 245.0,
-  "libelle": "P2 · S2 237-245 $",
+  "prix": 236.84,
+  "libelle": "Golden zone · Fib 0,618",
   "note": "Achat"
  },
  {
-  "id": "cto:JEDI_DE:54.5:b",
+  "id": "cto:GOOGL:269.64:b",
+  "nom": "Alphabet A",
+  "yahoo": "GOOGL",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 269.64,
+  "libelle": "P1 · Fib 0,5 (un tiers)",
+  "note": "Achat"
+ },
+ {
+  "id": "cto:JEDI_DE:58:b",
   "nom": "Space Innovators ETF",
   "yahoo": "JEDI.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 54.5,
-  "libelle": "P1 · S1 53,5-55,5 €",
+  "prix": 58.0,
+  "libelle": "Golden zone · Fib 0,618",
   "note": "Achat"
  },
  {
-  "id": "cto:JEDI_DE:64.43:b",
+  "id": "cto:JEDI_DE:70.08:b",
   "nom": "Space Innovators ETF",
   "yahoo": "JEDI.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 64.43,
-  "libelle": "P3 · EMA50 (tendance)",
+  "prix": 70.08,
+  "libelle": "Fib 0,5 · à surveiller",
   "note": "Achat"
  },
  {
-  "id": "cto:JEDI_DE:65.5:b",
-  "nom": "Space Innovators ETF",
-  "yahoo": "JEDI.DE",
-  "devise": "EUR",
-  "sens": "below",
-  "prix": 65.5,
-  "libelle": "Limite P3",
-  "note": "Achat"
- },
- {
-  "id": "cto:MSFT:424:b",
+  "id": "cto:MSFT:426.69:b",
   "nom": "Microsoft",
   "yahoo": "MSFT",
   "devise": "USD",
   "sens": "below",
-  "prix": 424.0,
-  "libelle": "P1 · S3 418-430 $",
+  "prix": 426.69,
+  "libelle": "Golden zone · Fib 0,618",
   "note": "Achat"
  },
  {
-  "id": "cto:MSFT:440:b",
+  "id": "cto:MSFT:451.98:b",
   "nom": "Microsoft",
   "yahoo": "MSFT",
   "devise": "USD",
   "sens": "below",
-  "prix": 440.0,
-  "libelle": "Limite P1",
+  "prix": 451.98,
+  "libelle": "P1 · Fib 0,5 (un tiers)",
   "note": "Achat"
  },
  {
-  "id": "cto:NFLX:56:b",
+  "id": "cto:NFLX:56.56:b",
   "nom": "Netflix",
   "yahoo": "NFLX",
   "devise": "USD",
   "sens": "below",
-  "prix": 56.0,
-  "libelle": "P1 · S1 54-56 $",
+  "prix": 56.56,
+  "libelle": "Support · creux de nov.",
   "note": "Achat"
  },
  {
-  "id": "cto:NVDA:103:b",
+  "id": "cto:NFLX:80.46:b",
+  "nom": "Netflix",
+  "yahoo": "NFLX",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 80.46,
+  "libelle": "Golden zone · Fib 0,618",
+  "note": "Achat"
+ },
+ {
+  "id": "cto:NVDA:123.55:b",
   "nom": "NVIDIA",
   "yahoo": "NVDA",
   "devise": "USD",
   "sens": "below",
-  "prix": 103.0,
-  "libelle": "P2 · S3 101-105 $",
+  "prix": 123.55,
+  "libelle": "Golden zone · Fib 0,618",
   "note": "Achat"
  },
  {
-  "id": "cto:NVDA:123.5:b",
+  "id": "cto:NVDA:146.42:b",
   "nom": "NVIDIA",
   "yahoo": "NVDA",
   "devise": "USD",
   "sens": "below",
-  "prix": 123.5,
-  "libelle": "P1 · S2 121-126 $",
+  "prix": 146.42,
+  "libelle": "P1 · Fib 0,5 (un tiers)",
   "note": "Achat"
  },
  {
-  "id": "cto:QUTM_DE:18.95:b",
+  "id": "cto:QUTM_DE:20.1:b",
   "nom": "Quantum Computing ETF",
   "yahoo": "QUTM.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 18.95,
-  "libelle": "P1 · S1 18,6-19,3 €",
+  "prix": 20.1,
+  "libelle": "Support suivant (0,786)",
   "note": "Achat"
  },
  {
-  "id": "cto:QUTM_DE:22.62:b",
+  "id": "cto:QUTM_DE:21.82:b",
   "nom": "Quantum Computing ETF",
   "yahoo": "QUTM.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 22.62,
-  "libelle": "P3 · EMA50 (tendance)",
+  "prix": 21.82,
+  "libelle": "Bas golden zone (0,65)",
   "note": "Achat"
  },
  {
-  "id": "cto:QUTM_DE:23.4:b",
+  "id": "cto:QUTM_DE:22.22:b",
   "nom": "Quantum Computing ETF",
   "yahoo": "QUTM.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 23.4,
-  "libelle": "Limite P3",
+  "prix": 22.22,
+  "libelle": "Golden zone · Fib 0,618",
+  "note": "Achat"
+ },
+ {
+  "id": "cto:QUTM_DE:23.72:b",
+  "nom": "Quantum Computing ETF",
+  "yahoo": "QUTM.DE",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 23.72,
+  "libelle": "Fib 0,5 · à surveiller",
   "note": "Achat"
  },
  {
@@ -540,13 +580,23 @@
   "note": "Achat"
  },
  {
-  "id": "cto:V:369:b",
+  "id": "cto:V:327.52:b",
   "nom": "Visa A",
   "yahoo": "V",
   "devise": "USD",
   "sens": "below",
-  "prix": 369.0,
-  "libelle": "P1 · S1 357-369 $",
+  "prix": 327.52,
+  "libelle": "Golden zone · Fib 0,618",
+  "note": "Achat"
+ },
+ {
+  "id": "cto:V:350.63:b",
+  "nom": "Visa A",
+  "yahoo": "V",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 350.63,
+  "libelle": "Fib 0,5 · à surveiller",
   "note": "Achat"
  },
  {
@@ -566,7 +616,7 @@
   "devise": "EUR",
   "sens": "below",
   "prix": 169.5,
-  "libelle": "Palier · Fib 0,5-0,618",
+  "libelle": "Zone Fib 0,5-0,618",
   "note": "Achat"
  },
  {
@@ -576,7 +626,7 @@
   "devise": "EUR",
   "sens": "below",
   "prix": 181.82,
-  "libelle": "Palier 2 · Fib 0,618",
+  "libelle": "Golden zone · Fib 0,618",
   "note": "Achat"
  },
  {
@@ -586,7 +636,7 @@
   "devise": "EUR",
   "sens": "below",
   "prix": 190.0,
-  "libelle": "Palier 1 · Fib 0,5",
+  "libelle": "Fib 0,5 · à surveiller",
   "note": "Achat"
  },
  {
@@ -610,12 +660,12 @@
   "note": "Vente"
  },
  {
-  "id": "pea:ALCPB:3.2:a",
+  "id": "pea:ALCPB:3.1:a",
   "nom": "Capital B",
   "yahoo": "ALCPB.PA",
   "devise": "EUR",
   "sens": "above",
-  "prix": 3.2,
+  "prix": 3.1,
   "libelle": "Zone de vente",
   "note": "Vente"
  },
@@ -646,7 +696,7 @@
   "devise": "EUR",
   "sens": "below",
   "prix": 5.62,
-  "libelle": "Palier 2 · Fib 0,618",
+  "libelle": "Golden zone · Fib 0,618",
   "note": "Achat"
  },
  {
@@ -656,7 +706,7 @@
   "devise": "EUR",
   "sens": "below",
   "prix": 5.87,
-  "libelle": "Palier 1 · Fib 0,5",
+  "libelle": "Fib 0,5 · à surveiller",
   "note": "Achat"
  },
  {
@@ -680,12 +730,12 @@
   "note": "Vente"
  },
  {
-  "id": "pea:STMPA:40.94:b",
+  "id": "pea:STMPA:40.97:b",
   "nom": "STMicroelectronics",
   "yahoo": "STMPA.PA",
   "devise": "EUR",
   "sens": "below",
-  "prix": 40.94,
+  "prix": 40.97,
   "libelle": "EMA50 · retour à Alléger",
   "note": "Invalidation"
  },
@@ -697,16 +747,6 @@
   "sens": "below",
   "prix": 1.806,
   "libelle": "Plus bas annuel",
-  "note": "Invalidation"
- },
- {
-  "id": "swing:CSX:45.77:b",
-  "nom": "CSX Corp",
-  "yahoo": "CSX",
-  "devise": "USD",
-  "sens": "below",
-  "prix": 45.77,
-  "libelle": "Stop",
   "note": "Invalidation"
  },
  {
