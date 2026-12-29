@@ -4,12 +4,12 @@
  "plafond_risque_usd": 120,
  "r3_autorise": false,
  "pistes": {
-  "R1": 16,
-  "R2": 3,
+  "R1": 14,
+  "R2": 0,
   "R3": 156
  },
- "genere_le": "2026-12-29T04:49:23+01:00",
- "derniere_seance": "2026-12-28",
+ "genere_le": "2026-12-29T22:25:37+01:00",
+ "derniere_seance": "2026-12-29",
  "nb_univers": 503,
  "nb_ok": 500,
  "nb_candidats": 193,
