@@ -310,12 +310,12 @@
   "note": "Vente"
  },
  {
-  "id": "cto:1211_HK:62.73:a",
+  "id": "cto:1211_HK:62.43:a",
   "nom": "BYD Co.",
   "yahoo": "1211.HK",
   "devise": "HKD",
   "sens": "above",
-  "prix": 62.73,
+  "prix": 62.43,
   "libelle": "Sortie · EMA50",
   "note": "Vente"
  },
@@ -400,22 +400,22 @@
   "note": "Achat"
  },
  {
-  "id": "cto:DFEN_DE:52.33:b",
+  "id": "cto:DFEN_DE:52.53:b",
   "nom": "Defense (VanEck)",
   "yahoo": "DFEN.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 52.33,
+  "prix": 52.53,
   "libelle": "P1 : Fib 0,5 (provisoire)",
   "note": "Achat"
  },
  {
-  "id": "cto:DFEN_DE:53.24:b",
+  "id": "cto:DFEN_DE:52.86:b",
   "nom": "Defense (VanEck)",
   "yahoo": "DFEN.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 53.24,
+  "prix": 52.86,
   "libelle": "P3 : EMA200",
   "note": "Achat"
  },
@@ -660,12 +660,12 @@
   "note": "Vente"
  },
  {
-  "id": "pea:ALCPB:3.1:a",
+  "id": "pea:ALCPB:3:a",
   "nom": "Capital B",
   "yahoo": "ALCPB.PA",
   "devise": "EUR",
   "sens": "above",
-  "prix": 3.1,
+  "prix": 3.0,
   "libelle": "Zone de vente",
   "note": "Vente"
  },
@@ -730,12 +730,12 @@
   "note": "Vente"
  },
  {
-  "id": "pea:STMPA:40.97:b",
+  "id": "pea:STMPA:41.01:b",
   "nom": "STMicroelectronics",
   "yahoo": "STMPA.PA",
   "devise": "EUR",
   "sens": "below",
-  "prix": 40.97,
+  "prix": 41.01,
   "libelle": "EMA50 · retour à Alléger",
   "note": "Invalidation"
  },
@@ -748,6 +748,26 @@
   "prix": 1.806,
   "libelle": "Plus bas annuel",
   "note": "Invalidation"
+ },
+ {
+  "id": "swing:APA:35.44:b",
+  "nom": "Apa Corp",
+  "yahoo": "APA",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 35.44,
+  "libelle": "Stop",
+  "note": "Invalidation"
+ },
+ {
+  "id": "swing:APA:46.35:a",
+  "nom": "Apa Corp",
+  "yahoo": "APA",
+  "devise": "USD",
+  "sens": "above",
+  "prix": 46.35,
+  "libelle": "Suiveur +10 % atteint",
+  "note": "Stop à remonter"
  },
  {
   "id": "swing:HSIC:78.48:b",
@@ -766,6 +786,26 @@
   "devise": "USD",
   "sens": "above",
   "prix": 93.64,
+  "libelle": "Suiveur +10 % atteint",
+  "note": "Stop à remonter"
+ },
+ {
+  "id": "swing:KDP:30.04:b",
+  "nom": "Keurig Dr Pepper",
+  "yahoo": "KDP",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 30.04,
+  "libelle": "Stop",
+  "note": "Invalidation"
+ },
+ {
+  "id": "swing:KDP:36.84:a",
+  "nom": "Keurig Dr Pepper",
+  "yahoo": "KDP",
+  "devise": "USD",
+  "sens": "above",
+  "prix": 36.84,
   "libelle": "Suiveur +10 % atteint",
   "note": "Stop à remonter"
  },
