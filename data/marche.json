@@ -12,8 +12,8 @@
   {
    "ticker": "SPY",
    "nom": "S&P 500",
-   "cloture": 738.64,
-   "var_jour_pct": -0.21,
+   "cloture": 738.58,
+   "var_jour_pct": -0.22,
    "perf_1s": 1.5,
    "perf_1m": 3.4,
    "perf_3m": -3.2,
@@ -21,8 +21,8 @@
    "au_dessus_ema20": true,
    "au_dessus_ema50": true,
    "au_dessus_ema200": true,
-   "ema20": 724.46,
-   "ema50": 732.76,
+   "ema20": 724.45,
+   "ema50": 732.75,
    "ema200": 727.62,
    "rsi": 56.6
   },
@@ -42,7 +42,7 @@
    "ema50": 671.93,
    "ema200": 675.3,
    "rsi": 56.0,
-   "rs_1m_vs_spy": 3.8,
+   "rs_1m_vs_spy": 3.9,
    "rs_3m_vs_spy": -4.5
   },
   {
@@ -67,19 +67,19 @@
   {
    "ticker": "^VIX",
    "nom": "VIX",
-   "cloture": 15.47,
-   "var_jour_pct": 4.39,
-   "perf_1s": -11.0,
-   "perf_1m": -42.3,
-   "perf_3m": -3.6,
-   "recul_pct": -61.4,
+   "cloture": 15.43,
+   "var_jour_pct": 4.12,
+   "perf_1s": -11.3,
+   "perf_1m": -42.4,
+   "perf_3m": -3.8,
+   "recul_pct": -61.5,
    "au_dessus_ema20": false,
    "au_dessus_ema50": false,
    "au_dessus_ema200": false,
    "ema20": 19.87,
-   "ema50": 20.39,
+   "ema50": 20.38,
    "ema200": 18.87,
-   "rsi": 40.0
+   "rsi": 39.9
   },
   {
    "ticker": "XLK",
@@ -116,7 +116,7 @@
    "ema50": 473.77,
    "ema200": 496.4,
    "rsi": 49.8,
-   "rs_1m_vs_spy": 3.8,
+   "rs_1m_vs_spy": 3.9,
    "rs_3m_vs_spy": -21.3
   },
   {
@@ -198,10 +198,10 @@
   {
    "ticker": "XLF",
    "nom": "Finance",
-   "cloture": 56.0,
-   "var_jour_pct": -0.18,
-   "perf_1s": 2.4,
-   "perf_1m": -0.5,
+   "cloture": 55.98,
+   "var_jour_pct": -0.21,
+   "perf_1s": 2.3,
+   "perf_1m": -0.6,
    "perf_3m": 3.7,
    "recul_pct": -6.4,
    "au_dessus_ema20": true,
@@ -210,9 +210,9 @@
    "ema20": 55.29,
    "ema50": 55.62,
    "ema200": 54.58,
-   "rsi": 54.6,
+   "rsi": 54.4,
    "rs_1m_vs_spy": -3.9,
-   "rs_3m_vs_spy": 7.0
+   "rs_3m_vs_spy": 6.9
   },
   {
    "ticker": "XLI",
@@ -269,7 +269,7 @@
    "ema200": 49.76,
    "rsi": 50.6,
    "rs_1m_vs_spy": -5.2,
-   "rs_3m_vs_spy": 4.8
+   "rs_3m_vs_spy": 4.9
   },
   {
    "ticker": "XLU",
@@ -310,5 +310,5 @@
    "rs_3m_vs_spy": 13.5
   }
  ],
- "genere_le": "2026-12-28T22:25:53+01:00"
+ "genere_le": "2026-12-29T01:23:57+01:00"
 }
