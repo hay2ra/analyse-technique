@@ -67,19 +67,19 @@
   {
    "ticker": "^VIX",
    "nom": "VIX",
-   "cloture": 15.5,
-   "var_jour_pct": 0.45,
-   "perf_1s": -8.8,
-   "perf_1m": -34.9,
-   "perf_3m": -5.1,
-   "recul_pct": -61.3,
+   "cloture": 15.55,
+   "var_jour_pct": 0.78,
+   "perf_1s": -8.5,
+   "perf_1m": -34.7,
+   "perf_3m": -4.8,
+   "recul_pct": -61.2,
    "au_dessus_ema20": false,
    "au_dessus_ema50": false,
    "au_dessus_ema200": false,
-   "ema20": 19.45,
+   "ema20": 19.46,
    "ema50": 20.19,
    "ema200": 18.84,
-   "rsi": 40.1
+   "rsi": 40.2
   },
   {
    "ticker": "XLK",
@@ -179,10 +179,10 @@
   {
    "ticker": "XLV",
    "nom": "Santé",
-   "cloture": 181.73,
-   "var_jour_pct": 0.21,
-   "perf_1s": 2.1,
-   "perf_1m": -0.9,
+   "cloture": 181.71,
+   "var_jour_pct": 0.2,
+   "perf_1s": 2.0,
+   "perf_1m": -1.0,
    "perf_3m": 6.9,
    "recul_pct": -5.1,
    "au_dessus_ema20": true,
@@ -191,7 +191,7 @@
    "ema20": 180.11,
    "ema50": 179.17,
    "ema200": 166.76,
-   "rsi": 54.7,
+   "rsi": 54.6,
    "rs_1m_vs_spy": -2.4,
    "rs_3m_vs_spy": 10.2
   },
@@ -310,5 +310,5 @@
    "rs_3m_vs_spy": 12.9
   }
  ],
- "genere_le": "2026-12-29T22:25:37+01:00"
+ "genere_le": "2026-12-29T23:00:28+01:00"
 }
