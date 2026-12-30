@@ -12,8 +12,8 @@
   {
    "ticker": "SPY",
    "nom": "S&P 500",
-   "cloture": 729.74,
-   "var_jour_pct": -0.89,
+   "cloture": 729.61,
+   "var_jour_pct": -0.9,
    "perf_1s": 0.1,
    "perf_1m": -0.1,
    "perf_3m": -4.0,
@@ -21,10 +21,10 @@
    "au_dessus_ema20": true,
    "au_dessus_ema50": false,
    "au_dessus_ema200": true,
-   "ema20": 725.98,
-   "ema50": 732.77,
+   "ema20": 725.96,
+   "ema50": 732.76,
    "ema200": 727.71,
-   "rsi": 51.6
+   "rsi": 51.5
   },
   {
    "ticker": "QQQ",
@@ -48,8 +48,8 @@
   {
    "ticker": "IWM",
    "nom": "Russell 2000",
-   "cloture": 262.43,
-   "var_jour_pct": -1.56,
+   "cloture": 262.45,
+   "var_jour_pct": -1.55,
    "perf_1s": -1.2,
    "perf_1m": -3.7,
    "perf_3m": -5.2,
@@ -67,16 +67,16 @@
   {
    "ticker": "^VIX",
    "nom": "VIX",
-   "cloture": 16.83,
-   "var_jour_pct": 8.23,
-   "perf_1s": -3.0,
+   "cloture": 16.82,
+   "var_jour_pct": 8.17,
+   "perf_1s": -3.1,
    "perf_1m": -23.4,
-   "perf_3m": 2.7,
+   "perf_3m": 2.6,
    "recul_pct": -58.0,
    "au_dessus_ema20": false,
    "au_dessus_ema50": false,
    "au_dessus_ema200": false,
-   "ema20": 19.21,
+   "ema20": 19.2,
    "ema50": 20.06,
    "ema200": 18.82,
    "rsi": 43.4
@@ -98,7 +98,7 @@
    "ema200": 169.46,
    "rsi": 51.1,
    "rs_1m_vs_spy": 2.4,
-   "rs_3m_vs_spy": -11.5
+   "rs_3m_vs_spy": -11.4
   },
   {
    "ticker": "SMH",
@@ -135,7 +135,7 @@
    "ema50": 110.12,
    "ema200": 110.04,
    "rsi": 58.1,
-   "rs_1m_vs_spy": 5.2,
+   "rs_1m_vs_spy": 5.3,
    "rs_3m_vs_spy": 7.5
   },
   {
@@ -287,7 +287,7 @@
    "ema50": 42.79,
    "ema200": 42.73,
    "rsi": 50.4,
-   "rs_1m_vs_spy": -0.4,
+   "rs_1m_vs_spy": -0.3,
    "rs_3m_vs_spy": 13.9
   },
   {
@@ -310,5 +310,5 @@
    "rs_3m_vs_spy": 13.3
   }
  ],
- "genere_le": "2026-12-30T22:26:22+01:00"
+ "genere_le": "2026-12-30T22:46:19+01:00"
 }
