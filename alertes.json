@@ -260,36 +260,6 @@
   "note": "Achat"
  },
  {
-  "id": "a75",
-  "nom": "Munich Re",
-  "yahoo": "MUV2.DE",
-  "devise": "EUR",
-  "sens": "below",
-  "prix": 520,
-  "libelle": "Palier 1 · Fib 0,5",
-  "note": "Achat"
- },
- {
-  "id": "a76",
-  "nom": "Allianz",
-  "yahoo": "ALV.DE",
-  "devise": "EUR",
-  "sens": "below",
-  "prix": 411.9,
-  "libelle": "Palier 1 · Fib 0,5",
-  "note": "Achat"
- },
- {
-  "id": "a77",
-  "nom": "Wolters Kluwer",
-  "yahoo": "WKL.AS",
-  "devise": "EUR",
-  "sens": "below",
-  "prix": 76.6,
-  "libelle": "Palier 1 · Fib 0,5",
-  "note": "Achat"
- },
- {
   "id": "a78",
   "nom": "LVMH",
   "yahoo": "MC.PA",
@@ -310,12 +280,12 @@
   "note": "Vente"
  },
  {
-  "id": "cto:1211_HK:62.43:a",
+  "id": "cto:1211_HK:62.31:a",
   "nom": "BYD Co.",
   "yahoo": "1211.HK",
   "devise": "HKD",
   "sens": "above",
-  "prix": 62.43,
+  "prix": 62.31,
   "libelle": "Sortie · EMA50",
   "note": "Vente"
  },
@@ -356,7 +326,7 @@
   "devise": "USD",
   "sens": "below",
   "prix": 216.68,
-  "libelle": "P1 · Fib 0,5 (un tiers)",
+  "libelle": "Fib 0,5 · premier tiers",
   "note": "Achat"
  },
  {
@@ -400,23 +370,63 @@
   "note": "Achat"
  },
  {
+  "id": "cto:BX:112.11:b",
+  "nom": "Blackstone",
+  "yahoo": "BX",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 112.11,
+  "libelle": "Support · Fib 0,786",
+  "note": "Achat"
+ },
+ {
+  "id": "cto:BX:118.71:b",
+  "nom": "Blackstone",
+  "yahoo": "BX",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 118.71,
+  "libelle": "Bas golden zone (0,65)",
+  "note": "Achat"
+ },
+ {
+  "id": "cto:BX:120.26:b",
+  "nom": "Blackstone",
+  "yahoo": "BX",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 120.26,
+  "libelle": "Golden zone · Fib 0,618",
+  "note": "Achat"
+ },
+ {
+  "id": "cto:BX:125.99:b",
+  "nom": "Blackstone",
+  "yahoo": "BX",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 125.99,
+  "libelle": "Fib 0,5 · à surveiller",
+  "note": "Achat"
+ },
+ {
   "id": "cto:DFEN_DE:52.53:b",
   "nom": "Defense (VanEck)",
   "yahoo": "DFEN.DE",
   "devise": "EUR",
   "sens": "below",
   "prix": 52.53,
-  "libelle": "P1 : Fib 0,5 (provisoire)",
+  "libelle": "Palier 1 : Fib 0,5 (provisoire)",
   "note": "Achat"
  },
  {
-  "id": "cto:DFEN_DE:52.86:b",
+  "id": "cto:DFEN_DE:52.92:b",
   "nom": "Defense (VanEck)",
   "yahoo": "DFEN.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 52.86,
-  "libelle": "P3 : EMA200",
+  "prix": 52.92,
+  "libelle": "Palier 3 : EMA200",
   "note": "Achat"
  },
  {
@@ -425,8 +435,8 @@
   "yahoo": "DFEN.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 57.0,
-  "libelle": "P2 : limite",
+  "prix": 57,
+  "libelle": "Palier 2 : limite",
   "note": "Achat"
  },
  {
@@ -446,7 +456,7 @@
   "devise": "USD",
   "sens": "below",
   "prix": 269.64,
-  "libelle": "P1 · Fib 0,5 (un tiers)",
+  "libelle": "Fib 0,5 · premier tiers",
   "note": "Achat"
  },
  {
@@ -455,7 +465,7 @@
   "yahoo": "JEDI.DE",
   "devise": "EUR",
   "sens": "below",
-  "prix": 58.0,
+  "prix": 58,
   "libelle": "Golden zone · Fib 0,618",
   "note": "Achat"
  },
@@ -486,7 +496,7 @@
   "devise": "USD",
   "sens": "below",
   "prix": 451.98,
-  "libelle": "P1 · Fib 0,5 (un tiers)",
+  "libelle": "Fib 0,5 · premier tiers",
   "note": "Achat"
  },
  {
@@ -526,7 +536,7 @@
   "devise": "USD",
   "sens": "below",
   "prix": 146.42,
-  "libelle": "P1 · Fib 0,5 (un tiers)",
+  "libelle": "Fib 0,5 · premier tiers",
   "note": "Achat"
  },
  {
@@ -570,13 +580,33 @@
   "note": "Achat"
  },
  {
-  "id": "cto:SPCX:132:b",
+  "id": "cto:SPCX:108.3:b",
   "nom": "SpaceX",
   "yahoo": "SPCX",
   "devise": "USD",
   "sens": "below",
-  "prix": 132.0,
-  "libelle": "P1 · E1 127,5-132 $",
+  "prix": 108.3,
+  "libelle": "Palier 3 · 105-108,3 $",
+  "note": "Achat"
+ },
+ {
+  "id": "cto:SPCX:122.98:b",
+  "nom": "SpaceX",
+  "yahoo": "SPCX",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 122.98,
+  "libelle": "Palier 2 · 118-123 $",
+  "note": "Achat"
+ },
+ {
+  "id": "cto:SPCX:136.42:b",
+  "nom": "SpaceX",
+  "yahoo": "SPCX",
+  "devise": "USD",
+  "sens": "below",
+  "prix": 136.42,
+  "libelle": "Palier 1 · 130,9-136,4 $",
   "note": "Achat"
  },
  {
@@ -605,7 +635,7 @@
   "yahoo": "AI.PA",
   "devise": "EUR",
   "sens": "below",
-  "prix": 165.0,
+  "prix": 165,
   "libelle": "Invalidation",
   "note": "Invalidation"
  },
@@ -635,7 +665,7 @@
   "yahoo": "AIR.PA",
   "devise": "EUR",
   "sens": "below",
-  "prix": 190.0,
+  "prix": 190,
   "libelle": "Fib 0,5 · à surveiller",
   "note": "Achat"
  },
@@ -655,7 +685,7 @@
   "yahoo": "AL2SI.PA",
   "devise": "EUR",
   "sens": "above",
-  "prix": 18.0,
+  "prix": 18,
   "libelle": "Vente",
   "note": "Vente"
  },
@@ -665,7 +695,7 @@
   "yahoo": "ALCPB.PA",
   "devise": "EUR",
   "sens": "above",
-  "prix": 3.0,
+  "prix": 3,
   "libelle": "Zone de vente",
   "note": "Vente"
  },
@@ -710,13 +740,23 @@
   "note": "Achat"
  },
  {
+  "id": "pea:LR:115.02:b",
+  "nom": "Legrand",
+  "yahoo": "LR.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 115.02,
+  "libelle": "Golden zone · Fib 0,618",
+  "note": "Achat"
+ },
+ {
   "id": "pea:SAF:259:b",
   "nom": "Safran",
   "yahoo": "SAF.PA",
   "devise": "EUR",
   "sens": "below",
-  "prix": 259.0,
-  "libelle": "Invalidation (hebdo)",
+  "prix": 259,
+  "libelle": "Invalidation (hebdomadaire)",
   "note": "Invalidation"
  },
  {
@@ -730,14 +770,44 @@
   "note": "Vente"
  },
  {
-  "id": "pea:STMPA:41.01:b",
+  "id": "pea:STMPA:41.05:b",
   "nom": "STMicroelectronics",
   "yahoo": "STMPA.PA",
   "devise": "EUR",
   "sens": "below",
-  "prix": 41.01,
+  "prix": 41.05,
   "libelle": "EMA50 · retour à Alléger",
   "note": "Invalidation"
+ },
+ {
+  "id": "pea:SU:201.75:b",
+  "nom": "Schneider Electric",
+  "yahoo": "SU.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 201.75,
+  "libelle": "Invalidation (hebdomadaire)",
+  "note": "Invalidation"
+ },
+ {
+  "id": "pea:SU:241.7:b",
+  "nom": "Schneider Electric",
+  "yahoo": "SU.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 241.7,
+  "libelle": "Tranche 1 · Fib 0,5",
+  "note": "Achat"
+ },
+ {
+  "id": "pea:SU:253.7:b",
+  "nom": "Schneider Electric",
+  "yahoo": "SU.PA",
+  "devise": "EUR",
+  "sens": "below",
+  "prix": 253.7,
+  "libelle": "Tranche 3 · EMA200",
+  "note": "Achat"
  },
  {
   "id": "pea:WBD:1.806:b",
