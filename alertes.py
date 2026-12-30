@@ -207,7 +207,7 @@ def main():
         for k, t in CRYPTOS.items():
             if t in series:
                 print(k, " ".join(f"{i:%H:%M}={v:.6g}" for i, v in series[t].iloc[-30:].items()))
-        notifier("Alertes prêtes", f"{len(alertes)} niveaux surveillés, dont {len(etat)} déjà atteints.", 3)
+        notifier("Alertes prêtes", f"{len(alertes)} niveaux surveillés, dont {len(etat)} déjà atteints.")
         enregistrer("Alertes : passage de test")
         return 0
 
