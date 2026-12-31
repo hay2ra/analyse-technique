@@ -770,12 +770,12 @@
   "note": "Vente"
  },
  {
-  "id": "pea:STMPA:41.05:b",
+  "id": "pea:STMPA:41.08:b",
   "nom": "STMicroelectronics",
   "yahoo": "STMPA.PA",
   "devise": "EUR",
   "sens": "below",
-  "prix": 41.05,
+  "prix": 41.08,
   "libelle": "EMA50 · retour à Alléger",
   "note": "Invalidation"
  },
