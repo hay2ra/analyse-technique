@@ -12,7 +12,7 @@
   {
    "ticker": "SPY",
    "nom": "S&P 500",
-   "cloture": 723.38,
+   "cloture": 723.41,
    "var_jour_pct": -0.85,
    "perf_1s": -1.5,
    "perf_1m": -1.8,
@@ -67,25 +67,25 @@
   {
    "ticker": "^VIX",
    "nom": "VIX",
-   "cloture": 17.61,
-   "var_jour_pct": 4.7,
-   "perf_1s": 12.3,
-   "perf_1m": -8.6,
-   "perf_3m": 15.0,
-   "recul_pct": -56.0,
+   "cloture": 17.69,
+   "var_jour_pct": 5.17,
+   "perf_1s": 12.8,
+   "perf_1m": -8.2,
+   "perf_3m": 15.5,
+   "recul_pct": -55.8,
    "au_dessus_ema20": false,
    "au_dessus_ema50": false,
    "au_dessus_ema200": false,
-   "ema20": 19.05,
+   "ema20": 19.06,
    "ema50": 19.97,
    "ema200": 18.8,
-   "rsi": 45.3
+   "rsi": 45.5
   },
   {
    "ticker": "XLK",
    "nom": "Technologie",
-   "cloture": 163.0,
-   "var_jour_pct": -1.36,
+   "cloture": 162.99,
+   "var_jour_pct": -1.37,
    "perf_1s": -2.3,
    "perf_1m": -1.4,
    "perf_3m": -17.5,
@@ -154,16 +154,16 @@
    "ema50": 116.72,
    "ema200": 115.43,
    "rsi": 48.5,
-   "rs_1m_vs_spy": -1.7,
+   "rs_1m_vs_spy": -1.8,
    "rs_3m_vs_spy": 12.6
   },
   {
    "ticker": "XLP",
    "nom": "Consommation de base",
-   "cloture": 87.86,
-   "var_jour_pct": -0.27,
+   "cloture": 87.88,
+   "var_jour_pct": -0.25,
    "perf_1s": -0.6,
-   "perf_1m": -2.0,
+   "perf_1m": -1.9,
    "perf_3m": 10.5,
    "recul_pct": -5.3,
    "au_dessus_ema20": false,
@@ -172,8 +172,8 @@
    "ema20": 88.7,
    "ema50": 88.28,
    "ema200": 84.69,
-   "rsi": 44.6,
-   "rs_1m_vs_spy": -0.2,
+   "rsi": 44.7,
+   "rs_1m_vs_spy": -0.1,
    "rs_3m_vs_spy": 15.5
   },
   {
@@ -198,8 +198,8 @@
   {
    "ticker": "XLF",
    "nom": "Finance",
-   "cloture": 54.92,
-   "var_jour_pct": -0.92,
+   "cloture": 54.9,
+   "var_jour_pct": -0.96,
    "perf_1s": -1.1,
    "perf_1m": -3.0,
    "perf_3m": 3.1,
@@ -207,10 +207,10 @@
    "au_dessus_ema20": false,
    "au_dessus_ema50": false,
    "au_dessus_ema200": true,
-   "ema20": 55.32,
+   "ema20": 55.31,
    "ema50": 55.6,
    "ema200": 54.61,
-   "rsi": 46.0,
+   "rsi": 45.9,
    "rs_1m_vs_spy": -1.2,
    "rs_3m_vs_spy": 8.1
   },
@@ -236,21 +236,21 @@
   {
    "ticker": "XLE",
    "nom": "Énergie",
-   "cloture": 62.77,
-   "var_jour_pct": 0.16,
-   "perf_1s": 2.0,
-   "perf_1m": 0.2,
-   "perf_3m": 0.8,
-   "recul_pct": -9.9,
+   "cloture": 62.74,
+   "var_jour_pct": 0.11,
+   "perf_1s": 1.9,
+   "perf_1m": 0.1,
+   "perf_3m": 0.7,
+   "recul_pct": -10.0,
    "au_dessus_ema20": true,
    "au_dessus_ema50": true,
    "au_dessus_ema200": true,
    "ema20": 61.38,
    "ema50": 61.9,
    "ema200": 59.02,
-   "rsi": 57.1,
-   "rs_1m_vs_spy": 2.0,
-   "rs_3m_vs_spy": 5.8
+   "rsi": 57.0,
+   "rs_1m_vs_spy": 1.9,
+   "rs_3m_vs_spy": 5.7
   },
   {
    "ticker": "XLB",
@@ -310,5 +310,5 @@
    "rs_3m_vs_spy": 13.5
   }
  ],
- "genere_le": "2026-12-31T22:25:59+01:00"
+ "genere_le": "2026-12-31T22:38:22+01:00"
 }
