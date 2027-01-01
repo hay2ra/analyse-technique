@@ -7,16 +7,16 @@
  "plafond_risque_usd": 60,
  "r3_autorise": true,
  "pistes": {
-  "R1": 21,
-  "R2": 1,
+  "R1": 18,
+  "R2": 0,
   "R3": 155
  },
- "genere_le": "2026-12-31T23:21:29+01:00",
- "derniere_seance": "2026-12-31",
+ "genere_le": "2027-01-01T02:30:12+01:00",
+ "derniere_seance": "2026-12-30",
  "nb_univers": 503,
  "nb_ok": 500,
- "nb_candidats": 206,
- "nb_candidats_resultats_connus": 206,
+ "nb_candidats": 198,
+ "nb_candidats_resultats_connus": 198,
  "nb_candidats_resultats_proches": 1,
  "echecs": [
   "FDXF",
